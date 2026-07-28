@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "positive_only_dataset": true,
+  "primary_split": "PediURF official test split",
+  "interpretation": "Sensitivity/false-negative summaries only; AUROC, specificity, and calibration are undefined because PediURF contains fracture-positive cases in this use.",
+  "n_runs": 10,
+  "architectures": [
+    "convnext_tiny",
+    "resnet18"
+  ],
+  "outputs": {
+    "per_run": "experiment/main/pediurf_positive_results/pediurf_per_run_metrics.csv",
+    "aggregate": "experiment/main/pediurf_positive_results/pediurf_aggregate_metrics.csv"
+  }
+}

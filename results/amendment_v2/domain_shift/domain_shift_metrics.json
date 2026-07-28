@@ -1,0 +1,21 @@
+{
+  "analysis": "label-free; fracture labels were not used",
+  "embedding_model": "fixed ImageNet ResNet-18",
+  "sampling_seed": 20260725,
+  "max_per_domain": 2000,
+  "device": "cuda:0",
+  "comparisons": {
+    "graz_vs_fracatlas": {
+      "domain_classifier_auroc_5fold": 0.9999963971176942,
+      "linear_mmd_squared": 131.29551696777344,
+      "reference_n": 2000,
+      "target_n": 1249
+    },
+    "graz_vs_ortho": {
+      "domain_classifier_auroc_5fold": 0.9992687747035572,
+      "linear_mmd_squared": 100.86497497558594,
+      "reference_n": 2000,
+      "target_n": 253
+    }
+  }
+}

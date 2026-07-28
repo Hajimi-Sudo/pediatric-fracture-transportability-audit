@@ -1,0 +1,14 @@
+{
+  "cross_dataset_candidates": 747,
+  "triage_counts": {
+    "C_low_similarity_hash_collision": 746,
+    "A_manual_review_priority": 1
+  },
+  "manual_review_queue": 1,
+  "automatic_exclusions": 0,
+  "rule": {
+    "A_manual_review_priority": "best pixel correlation >=0.995 and relative aspect ratio difference <=0.02",
+    "B_manual_review": "best pixel correlation >=0.98 and relative aspect ratio difference <=0.05",
+    "C_low_similarity_hash_collision": "all remaining dHash candidates"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "seed": "JOSR-20260725-v1",
+  "total_rows": 25905,
+  "included_rows": 25468,
+  "excluded_rows": 437,
+  "exact_duplicate_groups": 27,
+  "confirmed_near_duplicate_groups": 1,
+  "role_counts": {
+    "development_source_graz": 20327,
+    "external_stress_fracatlas_multianatomy": 2760,
+    "external_primary_fracatlas_hand": 1249,
+    "external_stress_orthofrac_multianatomy": 879,
+    "excluded": 437,
+    "external_secondary_orthofrac_wrist_forearm": 253
+  },
+  "split_counts": {
+    "train": 14117,
+    "external_test_locked": 5141,
+    "internal_test": 4133,
+    "validation": 2077,
+    "excluded": 437
+  },
+  "split_patient_counts": {
+    "train": 4264,
+    "validation": 609,
+    "internal_test": 1218
+  },
+  "role_label_counts": {
+    "development_source_graz": {
+      "1.0": 13550,
+      "0.0": 6777
+    },
+    "external_primary_fracatlas_hand": {
+      "0.0": 872,
+      "1.0": 377
+    },
+    "external_secondary_orthofrac_wrist_forearm": {
+      "1.0": 153,
+      "0.0": 100
+    },
+    "external_stress_fracatlas_multianatomy": {
+      "0.0": 2423,
+      "1.0": 337
+    },
+    "external_stress_orthofrac_multianatomy": {
+      "0.0": 475,
+      "1.0": 404
+    }
+  },
+  "limitations": [
+    "FracAtlas and OrthoFrac-XR lack patient identifiers.",
+    "External confidence intervals cannot account for unknown within-patient clustering.",
+    "OrthoFrac-XR wrist/forearm acute subset is a secondary analysis because n<300.",
+    "Perceptual-hash candidates are screening evidence and are not automatically excluded."
+  ],
+  "validation_checks": {
+    "no_exact_duplicate_leakage": true,
+    "confirmed_near_duplicates_quarantined": true,
+    "graz_patient_disjoint_splits": true,
+    "external_sets_locked": true,
+    "no_ambiguous_included_labels": true
+  }
+}

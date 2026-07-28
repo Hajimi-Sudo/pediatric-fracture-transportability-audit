@@ -1,0 +1,9 @@
+comparison,variable,standardized_mean_difference_target_minus_graz
+graz_internal_vs_fracatlas_hand,width,-0.011444646257547769
+graz_internal_vs_fracatlas_hand,height,-0.9670043422989912
+graz_internal_vs_fracatlas_hand,bytes,-2.7429132184033356
+graz_internal_vs_fracatlas_hand,aspect_ratio,2.4558806220615237
+graz_internal_vs_ortho_wrist_forearm,width,3.509618031627159
+graz_internal_vs_ortho_wrist_forearm,height,2.6156151069582187
+graz_internal_vs_ortho_wrist_forearm,bytes,-1.8125416380418475
+graz_internal_vs_ortho_wrist_forearm,aspect_ratio,1.471053542857693

@@ -1,0 +1,2 @@
+distance,dataset_a,path_a,dataset_b,path_b,cross_dataset,pixel_corr_direct,pixel_corr_horizontal_flip,best_pixel_corr,best_orientation,best_normalized_mae,relative_aspect_ratio_delta,triage_tier,automatic_exclusion
+0,FracAtlas,data/extracted/FracAtlas/FracAtlas/images/Fractured/IMG0002846.jpg,OrthoFrac-XR,data/extracted/OrthoFrac-XR/OrthoFrac-XR/proximal_fracture/proximal_134.jpg,True,0.9999865723672038,0.43856296367862707,0.9999865723672038,direct,0.00038663305417455806,0.0,A_manual_review_priority,False

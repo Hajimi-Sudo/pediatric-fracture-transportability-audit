@@ -1,0 +1,6 @@
+{
+  "analysis": "post-gate descriptive",
+  "completed_runs": 10,
+  "missing_runs": [],
+  "confidence_threshold_source": "each run's GRAZ validation 80% coverage"
+}

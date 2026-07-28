@@ -1,0 +1,11 @@
+,,sensitivity,sensitivity,specificity,specificity,error_rate,error_rate
+,,mean,std,mean,std,mean,std
+architecture,dataset,,,,,,
+convnext_tiny,fracatlas_known_benchmark,0.5358,0.0781,0.5711,0.0668,0.4396,0.0438
+convnext_tiny,internal_test,0.8935,0.0063,0.9387,0.0068,0.092,0.0025
+convnext_tiny,ortho_secondary,0.7399,0.0427,0.678,0.0785,0.2846,0.0398
+convnext_tiny,validation,0.9018,0.0086,0.9575,0.0079,0.0807,0.0037
+resnet18,fracatlas_known_benchmark,0.7639,0.2771,0.2759,0.3207,0.5768,0.1405
+resnet18,internal_test,0.9026,0.0136,0.9188,0.0159,0.0922,0.0071
+resnet18,ortho_secondary,0.8144,0.1625,0.39,0.3269,0.3534,0.0413
+resnet18,validation,0.9061,0.0171,0.9376,0.0174,0.084,0.0072

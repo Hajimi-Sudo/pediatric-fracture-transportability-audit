@@ -1,0 +1,97 @@
+{
+  "total_images": 25905,
+  "readable_images": 25846,
+  "unreadable_images": 59,
+  "dataset_image_counts": {
+    "GRAZPEDWRI-DX": 20327,
+    "FracAtlas": 4085,
+    "OrthoFrac-XR": 1493
+  },
+  "label_counts": {
+    "FracAtlas": {
+      "0.0": 3364,
+      "1.0": 721
+    },
+    "GRAZPEDWRI-DX": {
+      "1.0": 13550,
+      "0.0": 6777
+    },
+    "OrthoFrac-XR": {
+      "0.0": 576,
+      "1.0": 568,
+      "AMBIGUOUS": 349
+    }
+  },
+  "exact_duplicate_groups": 26,
+  "cross_dataset_exact_duplicate_groups": 9,
+  "perceptual_duplicate_pairs_at_hamming_leq_4": 50747,
+  "cross_dataset_perceptual_pairs": 747,
+  "within_dataset_perceptual_output_capped": true,
+  "cross_dataset_perceptual_pair_caps": {
+    "FracAtlas|GRAZPEDWRI-DX": false,
+    "FracAtlas|OrthoFrac-XR": false,
+    "GRAZPEDWRI-DX|OrthoFrac-XR": false
+  },
+  "unreadable_by_dataset": {
+    "FracAtlas": 59
+  },
+  "graz": {
+    "metadata_rows": 20327,
+    "images": 20327,
+    "unique_patients": 6091,
+    "unique_studies": 10699,
+    "missing_images_for_metadata": [],
+    "extra_images_without_metadata": [],
+    "fracture_visible_counts": {
+      "1.0": 13550,
+      "NA": 6777
+    },
+    "ao_classification_present": 14158
+  },
+  "fracatlas": {
+    "metadata_rows": 4083,
+    "images": 4085,
+    "unique_patient_identifier_available": false,
+    "missing_images_for_metadata": [],
+    "extra_images_without_metadata": [],
+    "fractured_counts": {
+      "0": 3364,
+      "1": 719
+    },
+    "multiscan_positive": 396,
+    "hardware_positive": 99
+  },
+  "orthofrac": {
+    "metadata_rows": 1493,
+    "images": 1493,
+    "unique_patient_identifier_available": false,
+    "missing_images_for_metadata": [],
+    "extra_images_without_metadata": [],
+    "category_counts": {
+      "distal_fracture": 314,
+      "non_fracture": 576,
+      "post_fracture": 349,
+      "proximal_fracture": 254
+    },
+    "post_fracture_ambiguous": 349,
+    "bone_type_counts": {
+      "elbow": 337,
+      "femur": 262,
+      "tibia": 237,
+      "ulna": 120,
+      "radius": 114,
+      "humerus": 104,
+      "hip join": 90,
+      "knee": 86,
+      "carpal": 54,
+      "shoulder": 45,
+      "fibula": 18,
+      "metacarpal": 15,
+      "calcaneus": 5,
+      "foot": 2,
+      "finger": 2,
+      "tarsal": 1,
+      "metatarsal": 1
+    }
+  }
+}

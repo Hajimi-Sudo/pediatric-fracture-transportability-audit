@@ -1,0 +1,22 @@
+# Raw datasets and heavy artifacts
+data/extracted/
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+
+# Python/runtime caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Logs and local environments
+*.log
+.env
+.venv/
+venv/
+
+# OS/editor files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,3 @@
+group_id,dataset_a,path_a,dataset_b,path_b,adjudication,evidence
+confirmed_near_0001,FracAtlas,data/extracted/FracAtlas/FracAtlas/images/Fractured/IMG0002846.jpg,OrthoFrac-XR,data/extracted/OrthoFrac-XR/OrthoFrac-XR/proximal_fracture/proximal_134.jpg,same_image,"dHash distance 0; normalized pixel correlation 0.999987; identical aspect ratio; manual side-by-side confirmation"
+confirmed_near_0001,FracAtlas,data/extracted/FracAtlas/FracAtlas/images/Fractured/IMG0002846.jpg,FracAtlas,data/extracted/FracAtlas/FracAtlas/images/Fractured/IMG0004209.jpg,same_image,"IMG0004209.jpg is byte-identical to OrthoFrac-XR proximal_134.jpg; transitive closure of the manually confirmed near-duplicate component"

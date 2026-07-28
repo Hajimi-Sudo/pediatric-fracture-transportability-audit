@@ -1,0 +1,25 @@
+{
+  "manifest": "data/metadata/splits/pediurf_positive_manifest_v1.csv",
+  "n_images": 10530,
+  "n_test_images_raw": 2106,
+  "n_test_images_included": 2105,
+  "n_exact_duplicate_noncanonical": 1,
+  "split_counts": {
+    "test": 2106,
+    "train": 8424
+  },
+  "projection_counts": {
+    "front": 5265,
+    "side": 5265
+  },
+  "fracture_region_counts": {
+    "Distal ulna and radius fractures": 6748,
+    "Midshaft ulna and radius fractures": 2638,
+    "Proximal ulna and radius fractures": 1144
+  },
+  "readable_counts": {
+    "true": 10530
+  },
+  "positive_only_dataset": true,
+  "primary_analysis_split": "test"
+}

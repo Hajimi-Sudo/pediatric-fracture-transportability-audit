@@ -1,0 +1,6 @@
+{
+  "expected_runs": 10,
+  "completed_runs": 10,
+  "missing_runs": [],
+  "selection_rule": "none; all protocol-approved runs reported"
+}
